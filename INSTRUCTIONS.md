@@ -16,6 +16,7 @@ Module #15 - Module X v2 (GUI version)
 - Qt - [Documentation](https://doc.qt.io/)
 - wxWidgets - [Manual](https://docs.wxwidgets.org/3.2/)
 - FLTK - [Manual](https://www.fltk.org/doc-1.3/fltk.pdf)
+- WASM - [Documentation](https://emscripten.org/docs/index.html)
 
 3. Re-implement the module to use a GUI application instead of the terminal
 
